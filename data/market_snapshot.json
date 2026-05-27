@@ -1,0 +1,155 @@
+{
+  "snapshot_date": "2026-05-27",
+  "source_note": "WebSearch 기반 종합 — Crestwood/FactSet/Fed/Yahoo/CNBC/Bloomberg/한국 언론 등",
+  "us_market": {
+    "indices": {
+      "sp500": {
+        "level": 7410,
+        "forward_pe": 21.1,
+        "trailing_pe": 30.0,
+        "pe_5y_avg": 19.9,
+        "pe_10y_avg": 18.9,
+        "ytd_change_pct": "약 -2~-3 (Mag7 부진으로 변동성, 4월 7,209 신고가 후 횡보)",
+        "q1_2026_net_margin_pct": 13.4
+      },
+      "nasdaq_composite": {
+        "level": 24892,
+        "comment": "신고가 경신 후 횡보"
+      },
+      "nasdaq_100": {
+        "forward_pe": 32.5,
+        "trailing_pe": 35.9
+      },
+      "vix": 17.26
+    },
+    "rates_and_inflation": {
+      "fed_funds_range_pct": "3.50-3.75",
+      "fed_meetings_held_steady_2026": ["1월", "3월", "4월"],
+      "cpi_yoy_apr_2026_pct": 3.8,
+      "cpi_yoy_mar_2026_pct": 3.3,
+      "core_cpi_yoy_mar_2026_pct": 2.6,
+      "core_pce_recent_pct": 3.0,
+      "outlook": "Fed median dot은 2026년 0.25%p 인하 1회 시사, 시장은 동결 지속 가능성 더 높게 가격",
+      "oil_price_shock": "2~4월 유가 +76% 급등이 인플레 재가속 우려 자극"
+    },
+    "magnificent_7": {
+      "summary_ytd": "Mag7 합산 -7% (2026 YTD), 4월 이후 어닝으로 일부 반등",
+      "msft": {"ytd_pct": -23.4, "from_ath_pct": -31.7, "ath_date": "2025-07-31", "ath_price": 555.45},
+      "earnings_growth_estimate_2026_pct": 18,
+      "sp493_earnings_growth_2026_pct": 11,
+      "concentration_risk_note": "4월 이후 +$4.8T 회복 — 다시 집중도 상승 = S&P/Nasdaq 리스크"
+    },
+    "sectors": {
+      "leading": ["Industrials (XLI)", "Energy (XLE)"],
+      "improving": ["Consumer Staples (defensive)"],
+      "weakening": ["Healthcare (XLV)"],
+      "lagging_then_rebound": ["Technology (XLK) — 4월 반등"]
+    },
+    "commodities": {
+      "gold": {
+        "ath_2026": 5589,
+        "ath_date": "2026-01-28",
+        "current_may": 4694,
+        "pullback_from_ath_pct": -16,
+        "central_bank_buying_2025_china_tons": 260,
+        "central_bank_buying_2025_india_tons": 110,
+        "jpm_q4_2026_avg_target": 5055,
+        "consensus_target_range": "5400-6200",
+        "driver": "탈달러화, 중앙은행 매수, 지정학"
+      }
+    }
+  },
+  "korea_market": {
+    "kospi": {
+      "level_may_2026": 7000,
+      "milestone": "2026-05-06 사상 첫 7,000 돌파 (장중 7,300까지)",
+      "market_cap_krw_trillion": 6000,
+      "ytd_change_pct_approx": "+18.5 (5월 기준)",
+      "house_targets_2026": {
+        "신한투자": 8600,
+        "JP모건": 8500,
+        "하나증권": 8470,
+        "삼성증권": 8400
+      }
+    },
+    "kosdaq": {
+      "top_holdings": [
+        {"ticker": "알테오젠 (196170)", "market_cap_krw_trillion": 20.14, "rank": 1, "sector": "바이오/제약 (Halozyme SC 기술)"},
+        {"ticker": "에코프로비엠 (247540)", "rank": 2, "sector": "2차전지 양극재"},
+        {"ticker": "레인보우로보틱스 (277810)", "sector": "휴머노이드/협동로봇 (삼성전자 인수)"},
+        {"ticker": "에코프로 (086520)", "sector": "2차전지 지주"},
+        {"ticker": "HLB", "sector": "바이오"}
+      ],
+      "comment": "코스피 대비 상대 약세지만 바이오(알테오젠), 로봇(레인보우) 등 테마주 강세"
+    },
+    "value_up_program": {
+      "purpose": "Korea Discount 해소 — 글로벌 대비 -30% 저평가",
+      "pillars": ["세제 인센티브 (자발적 가치제고)", "Korea Value-up Index 신설", "한국거래소 전담팀"],
+      "msci_korea_2026_eps_growth_pct": 30,
+      "msci_korea_forward_pe": 10.8,
+      "msci_apac_forward_pe": 15.4,
+      "foreign_investor_stance": "Long-term underweight → Active overweight 전환, AI+개혁 테마로 분류"
+    },
+    "leaders": {
+      "삼성전자": {"may_change_pct": 29.5, "driver": "HBM/AI 메모리"},
+      "SK하이닉스": {"may_change_pct": 46.2, "driver": "HBM 1위, AI 서버 메모리 폭발", "ath_close_krw": 1654000, "ath_date": "2026-05-07"},
+      "SK스퀘어": {"may_change_pct": 41.1, "driver": "SK하이닉스 지분가치"},
+      "LG에너지솔루션": {"comment": "+2.12% (5/6) — 2차전지 회복 신호"},
+      "현대차": {"comment": "+2.04% (5/6)"}
+    },
+    "concentration_risk": {
+      "top4_share_jan2_pct": 38.83,
+      "top4_share_may6_pct": 49.49,
+      "top4_tickers": ["삼성전자", "SK하이닉스", "삼성전자우", "SK스퀘어"],
+      "note": "지수 상승에도 5월 6일 상승 200종목 vs 하락 679종목 — 극단적 쏠림"
+    }
+  },
+  "investor_actions_recent": {
+    "berkshire_hathaway_13f_q1_2026": {
+      "filing_date": "2026-05-15",
+      "ceo_transition": "Greg Abel 인수 첫 분기",
+      "total_changes": 29,
+      "new_buys": ["Delta Air Lines", "Alphabet Class C"],
+      "added_significantly": [
+        {"ticker": "GOOGL", "change_pct": 203.99},
+        {"ticker": "NYT", "change_pct": 199.0},
+        {"ticker": "LEN", "change_pct": 43.24}
+      ],
+      "exited_count": 16,
+      "portfolio_holdings": 26,
+      "top5_holdings": [
+        {"ticker": "AAPL", "weight_pct": 21.99},
+        {"ticker": "AXP", "weight_pct": 17.43},
+        {"ticker": "KO", "weight_pct": 11.56},
+        {"ticker": "BAC", "weight_pct": 9.52},
+        {"ticker": "CVX", "weight_pct": 6.64}
+      ],
+      "interpretation": "Combs 운용 종목 대거 정리, GOOGL 신규 베팅, Delta 재진입"
+    },
+    "ark_invest": {
+      "top_holdings_2026": [
+        {"ticker": "TSLA", "weight_pct_approx": 10, "thesis": "Robotaxi $2,600 target by 2029"},
+        {"ticker": "ROKU", "weight_pct_approx": 7},
+        {"ticker": "COIN", "weight_pct_approx": 6}
+      ],
+      "recent_rotation": "TSLA 일부 차익실현 → COIN, Recursion, Oklo 확대",
+      "focus_2026": "AI 인프라, DeFi, 합성생물학"
+    }
+  },
+  "narratives": {
+    "bull_case": [
+      "AI 인프라 사이클 (반도체, 데이터센터, 전력)",
+      "S&P500 Q1 순이익률 13.4% 사상 최고",
+      "Fed 인하 1회 가능성 잔존",
+      "한국 반도체 슈퍼사이클"
+    ],
+    "bear_case": [
+      "CPI 3.8% 재가속 — Fed 동결 장기화",
+      "S&P500 forward P/E 21.1로 10년 평균 18.9 상회",
+      "Mag7 다시 집중도 상승 = 지수 리스크",
+      "한국 시장 극단적 쏠림 (상위 4종목 49.5%)",
+      "유가 76% 급등 후 인플레 재점화",
+      "금 16% 조정 = 안전자산 차익실현 신호 vs 거품 진정"
+    ]
+  }
+}
